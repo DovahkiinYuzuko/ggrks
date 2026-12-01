@@ -1,0 +1,14 @@
+# project:ggrks
+*
+!.gitignore
+# ---AUTO-Generated---
+# .gitignores/references.gitignore
+!references/
+!references/*.md
+# .gitignores/root.gitignore
+!README.md
+!LICENSE.*
+!SKILL.md
+# .gitignores/scripts.gitignore
+!scripts/
+!scripts/*.py
